@@ -1,0 +1,6 @@
+Flask
+Flask-SQLAlchemy
+SQLAlchemy>=2.0
+python-dotenv
+psycopg[binary]
+gunicorn
